@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn more about my journey and skills in web development and accessibility.">
+    <title>About | Semantic Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header role="banner">
+        <div class="container header-inner">
+            <a href="index.html" class="logo" aria-label="Portfolio Home">
+                <span style="font-size: 1.5rem; font-weight: 800; color: var(--accent);">SP.</span>
+            </a>
+            <nav aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active" aria-current="page">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="theme-toggle" aria-label="Toggle Theme">☀️</button>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="container" style="padding: 6rem 0;">
+            <div class="grid-layout" style="grid-template-columns: 1fr; align-items: start;">
+                <div class="reveal">
+                    <h1 style="font-size: clamp(2.5rem, 8vw, 4rem); margin-bottom: 2rem;">About Me</h1>
+                    <p style="font-size: 1.125rem; margin-bottom: 1.5rem;">
+                        Hello! I'm a developer dedicated to creating a more inclusive and structured web. My journey began with a fascination for how code can bridge the gap between people and technology.
+                    </p>
+                    <p style="font-size: 1.125rem;">
+                        Today, I specialize in Semantic HTML5 and WCAG-compliant design, ensuring that every project I touch is accessible to everyone, regardless of their browsing method.
+                    </p>
+                </div>
+                <aside class="glass-card reveal" aria-labelledby="skills-heading">
+                    <h2 id="skills-heading" style="margin-bottom: 1.5rem; color: var(--accent);">Core Skills</h2>
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+                        <span class="tag">Semantic HTML5</span>
+                        <span class="tag">WCAG 2.1 Compliance</span>
+                        <span class="tag">ARIA Authoring</span>
+                        <span class="tag">Modern CSS</span>
+                        <span class="tag">SEO Strategy</span>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <p style="text-align: center; color: var(--text-secondary); font-size: 0.875rem; border-top: 1px solid var(--glass-border); padding-top: 2rem;">
+                &copy; 2026 Semantic Portfolio. Built with Semantic HTML5.
+            </p>
+        </div>
+    </footer>
+    
+    <style>
+        .visually-hidden {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+    </style>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
